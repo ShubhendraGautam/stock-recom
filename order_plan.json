@@ -1,61 +1,61 @@
 {
- "generated": "2026-10-30",
+ "generated": "2026-12-01",
  "picks": [
   {
-   "symbol": "APOLLOHOSP",
-   "price": 8448.0,
-   "conviction": 70.0,
-   "stop": 8003.35,
-   "target": 9003.81
+   "symbol": "DIVISLAB",
+   "price": 12134.0,
+   "conviction": 74.3,
+   "stop": 11478.44,
+   "target": 12953.45
+  },
+  {
+   "symbol": "PNB",
+   "price": 150.13999938964844,
+   "conviction": 72.5,
+   "stop": 141.4,
+   "target": 161.06
   },
   {
    "symbol": "INDHOTEL",
-   "price": 811.6500244140625,
-   "conviction": 70.0,
-   "stop": 770.98,
-   "target": 862.48
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "price": 1850.0,
-   "conviction": 69.8,
-   "stop": 1747.76,
-   "target": 1977.8
+   "price": 918.0,
+   "conviction": 71.1,
+   "stop": 873.78,
+   "target": 973.27
   },
   {
    "symbol": "KOTAKBANK",
-   "price": 461.6000061035156,
-   "conviction": 69.3,
-   "stop": 441.84,
-   "target": 486.3
+   "price": 519.7000122070312,
+   "conviction": 70.9,
+   "stop": 496.34,
+   "target": 548.9
   },
   {
-   "symbol": "TECHM",
-   "price": 1790.800048828125,
-   "conviction": 68.5,
-   "stop": 1684.46,
-   "target": 1923.73
+   "symbol": "ICICIBANK",
+   "price": 1646.0,
+   "conviction": 70.7,
+   "stop": 1565.56,
+   "target": 1746.55
   },
   {
    "symbol": "BHARTIARTL",
-   "price": 1973.699951171875,
-   "conviction": 67.3,
-   "stop": 1886.71,
-   "target": 2082.43
+   "price": 2097.39990234375,
+   "conviction": 70.5,
+   "stop": 2002.52,
+   "target": 2216.0
   },
   {
-   "symbol": "DIVISLAB",
-   "price": 9780.0,
-   "conviction": 67.2,
-   "stop": 9287.1,
-   "target": 10396.13
+   "symbol": "APOLLOHOSP",
+   "price": 9110.0,
+   "conviction": 70.1,
+   "stop": 8712.47,
+   "target": 9606.91
   },
   {
-   "symbol": "JSWSTEEL",
-   "price": 1246.0,
-   "conviction": 66.9,
-   "stop": 1181.88,
-   "target": 1326.15
+   "symbol": "ADANIPORTS",
+   "price": 1867.5999755859375,
+   "conviction": 69.5,
+   "stop": 1773.73,
+   "target": 1984.93
   }
  ]
 }
