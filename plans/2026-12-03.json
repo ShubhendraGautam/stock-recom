@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-03",
+ "picks": [
+  {
+   "symbol": "DIVISLAB",
+   "price": 12681.0,
+   "conviction": 74.8,
+   "stop": 12023.42,
+   "target": 13502.97
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8172.0,
+   "conviction": 71.7,
+   "stop": 7769.96,
+   "target": 8674.55
+  },
+  {
+   "symbol": "PNB",
+   "price": 145.6999969482422,
+   "conviction": 71.7,
+   "stop": 137.03,
+   "target": 156.53
+  },
+  {
+   "symbol": "ICICIBANK",
+   "price": 1643.0,
+   "conviction": 71.0,
+   "stop": 1566.56,
+   "target": 1738.56
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "price": 9384.0,
+   "conviction": 70.6,
+   "stop": 8971.18,
+   "target": 9900.03
+  },
+  {
+   "symbol": "HAL",
+   "price": 5470.0,
+   "conviction": 70.3,
+   "stop": 5204.2,
+   "target": 5802.25
+  },
+  {
+   "symbol": "INDHOTEL",
+   "price": 901.9000244140625,
+   "conviction": 70.1,
+   "stop": 857.74,
+   "target": 957.1
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "price": 2053.89990234375,
+   "conviction": 70.1,
+   "stop": 1958.65,
+   "target": 2172.96
+  }
+ ]
+}
