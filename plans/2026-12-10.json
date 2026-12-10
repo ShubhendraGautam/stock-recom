@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-10",
+ "picks": [
+  {
+   "symbol": "DIVISLAB",
+   "price": 12733.0,
+   "conviction": 73.8,
+   "stop": 12126.23,
+   "target": 13491.46
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8252.0,
+   "conviction": 71.6,
+   "stop": 7890.55,
+   "target": 8703.81
+  },
+  {
+   "symbol": "PNB",
+   "price": 151.17999267578125,
+   "conviction": 71.6,
+   "stop": 142.51,
+   "target": 162.02
+  },
+  {
+   "symbol": "TECHM",
+   "price": 947.7999877929688,
+   "conviction": 71.1,
+   "stop": 890.04,
+   "target": 1020.0
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "price": 5409.0,
+   "conviction": 70.4,
+   "stop": 5093.82,
+   "target": 5802.97
+  },
+  {
+   "symbol": "HAL",
+   "price": 5475.0,
+   "conviction": 69.9,
+   "stop": 5194.76,
+   "target": 5825.29
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "price": 1882.800048828125,
+   "conviction": 69.8,
+   "stop": 1798.26,
+   "target": 1988.47
+  },
+  {
+   "symbol": "ICICIBANK",
+   "price": 1660.0,
+   "conviction": 68.9,
+   "stop": 1590.37,
+   "target": 1747.04
+  }
+ ]
+}
