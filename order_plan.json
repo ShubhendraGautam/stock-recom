@@ -1,61 +1,61 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "picks": [
   {
    "symbol": "DIVISLAB",
-   "price": 12733.0,
-   "conviction": 73.8,
-   "stop": 12126.23,
-   "target": 13491.46
-  },
-  {
-   "symbol": "EICHERMOT",
-   "price": 8252.0,
-   "conviction": 71.6,
-   "stop": 7890.55,
-   "target": 8703.81
-  },
-  {
-   "symbol": "PNB",
-   "price": 151.17999267578125,
-   "conviction": 71.6,
-   "stop": 142.51,
-   "target": 162.02
-  },
-  {
-   "symbol": "TECHM",
-   "price": 947.7999877929688,
-   "conviction": 71.1,
-   "stop": 890.04,
-   "target": 1020.0
+   "price": 12721.0,
+   "conviction": 73.5,
+   "stop": 12084.43,
+   "target": 13516.71
   },
   {
    "symbol": "HEROMOTOCO",
-   "price": 5409.0,
-   "conviction": 70.4,
-   "stop": 5093.82,
-   "target": 5802.97
+   "price": 5502.5,
+   "conviction": 72.3,
+   "stop": 5188.62,
+   "target": 5894.85
   },
   {
-   "symbol": "HAL",
-   "price": 5475.0,
-   "conviction": 69.9,
-   "stop": 5194.76,
-   "target": 5825.29
+   "symbol": "EICHERMOT",
+   "price": 8301.0,
+   "conviction": 71.7,
+   "stop": 7935.37,
+   "target": 8758.04
   },
   {
-   "symbol": "ADANIPORTS",
-   "price": 1882.800048828125,
-   "conviction": 69.8,
-   "stop": 1798.26,
-   "target": 1988.47
+   "symbol": "PNB",
+   "price": 150.9499969482422,
+   "conviction": 71.3,
+   "stop": 142.35,
+   "target": 161.7
+  },
+  {
+   "symbol": "TECHM",
+   "price": 955.5,
+   "conviction": 71.2,
+   "stop": 899.51,
+   "target": 1025.48
+  },
+  {
+   "symbol": "INDHOTEL",
+   "price": 920.25,
+   "conviction": 70.8,
+   "stop": 876.04,
+   "target": 975.51
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "price": 2024.0,
+   "conviction": 70.0,
+   "stop": 1932.22,
+   "target": 2138.72
   },
   {
    "symbol": "ICICIBANK",
-   "price": 1660.0,
-   "conviction": 68.9,
-   "stop": 1590.37,
-   "target": 1747.04
+   "price": 1674.0,
+   "conviction": 70.0,
+   "stop": 1604.66,
+   "target": 1760.68
   }
  ]
 }
