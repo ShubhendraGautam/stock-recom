@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "picks": [
   {
    "symbol": "DIVISLAB",
    "price": 12721.0,
-   "conviction": 73.5,
+   "conviction": 73.7,
    "stop": 12084.43,
    "target": 13516.71
   },
   {
    "symbol": "HEROMOTOCO",
    "price": 5502.5,
-   "conviction": 72.3,
+   "conviction": 72.7,
    "stop": 5188.62,
    "target": 5894.85
   },
   {
    "symbol": "EICHERMOT",
    "price": 8301.0,
-   "conviction": 71.7,
+   "conviction": 72.3,
    "stop": 7935.37,
    "target": 8758.04
   },
@@ -32,28 +32,28 @@
   {
    "symbol": "TECHM",
    "price": 955.5,
-   "conviction": 71.2,
+   "conviction": 71.0,
    "stop": 899.51,
    "target": 1025.48
   },
   {
    "symbol": "INDHOTEL",
    "price": 920.25,
-   "conviction": 70.8,
+   "conviction": 70.3,
    "stop": 876.04,
    "target": 975.51
   },
   {
    "symbol": "BHARTIARTL",
    "price": 2024.0,
-   "conviction": 70.0,
+   "conviction": 69.9,
    "stop": 1932.22,
    "target": 2138.72
   },
   {
    "symbol": "ICICIBANK",
    "price": 1674.0,
-   "conviction": 70.0,
+   "conviction": 69.5,
    "stop": 1604.66,
    "target": 1760.68
   }
