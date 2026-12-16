@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-16",
+ "picks": [
+  {
+   "symbol": "DIVISLAB",
+   "price": 12602.0,
+   "conviction": 73.7,
+   "stop": 11964.13,
+   "target": 13399.33
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "price": 9566.0,
+   "conviction": 72.2,
+   "stop": 9205.02,
+   "target": 10017.23
+  },
+  {
+   "symbol": "LODHA",
+   "price": 1249.0,
+   "conviction": 71.4,
+   "stop": 1154.03,
+   "target": 1367.72
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8430.0,
+   "conviction": 71.3,
+   "stop": 8064.12,
+   "target": 8887.34
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "price": 2020.800048828125,
+   "conviction": 70.1,
+   "stop": 1935.3,
+   "target": 2127.68
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "price": 58100.0,
+   "conviction": 69.8,
+   "stop": 55547.58,
+   "target": 61290.52
+  },
+  {
+   "symbol": "TECHM",
+   "price": 945.0,
+   "conviction": 69.8,
+   "stop": 890.8,
+   "target": 1012.75
+  },
+  {
+   "symbol": "PNB",
+   "price": 143.10000610351562,
+   "conviction": 69.8,
+   "stop": 134.46,
+   "target": 153.9
+  }
+ ]
+}
