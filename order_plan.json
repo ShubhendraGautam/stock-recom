@@ -1,61 +1,61 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "picks": [
   {
    "symbol": "DIVISLAB",
-   "price": 12602.0,
-   "conviction": 73.7,
-   "stop": 11964.13,
-   "target": 13399.33
+   "price": 12734.0,
+   "conviction": 74.8,
+   "stop": 12102.98,
+   "target": 13522.77
   },
   {
    "symbol": "APOLLOHOSP",
-   "price": 9566.0,
-   "conviction": 72.2,
-   "stop": 9205.02,
-   "target": 10017.23
-  },
-  {
-   "symbol": "LODHA",
-   "price": 1249.0,
-   "conviction": 71.4,
-   "stop": 1154.03,
-   "target": 1367.72
-  },
-  {
-   "symbol": "EICHERMOT",
-   "price": 8430.0,
-   "conviction": 71.3,
-   "stop": 8064.12,
-   "target": 8887.34
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "price": 2020.800048828125,
-   "conviction": 70.1,
-   "stop": 1935.3,
-   "target": 2127.68
+   "price": 9575.5,
+   "conviction": 72.6,
+   "stop": 9216.87,
+   "target": 10023.78
   },
   {
    "symbol": "BOSCHLTD",
-   "price": 58100.0,
-   "conviction": 69.8,
-   "stop": 55547.58,
-   "target": 61290.52
+   "price": 57950.0,
+   "conviction": 71.8,
+   "stop": 55453.47,
+   "target": 61070.66
   },
   {
-   "symbol": "TECHM",
-   "price": 945.0,
-   "conviction": 69.8,
-   "stop": 890.8,
-   "target": 1012.75
+   "symbol": "EICHERMOT",
+   "price": 8356.0,
+   "conviction": 71.8,
+   "stop": 7992.26,
+   "target": 8810.68
   },
   {
    "symbol": "PNB",
-   "price": 143.10000610351562,
-   "conviction": 69.8,
-   "stop": 134.46,
-   "target": 153.9
+   "price": 143.86000061035156,
+   "conviction": 71.5,
+   "stop": 135.48,
+   "target": 154.34
+  },
+  {
+   "symbol": "LODHA",
+   "price": 1235.0,
+   "conviction": 70.5,
+   "stop": 1140.81,
+   "target": 1352.74
+  },
+  {
+   "symbol": "HAL",
+   "price": 5426.0,
+   "conviction": 70.3,
+   "stop": 5168.81,
+   "target": 5747.48
+  },
+  {
+   "symbol": "MOTHERSON",
+   "price": 169.0,
+   "conviction": 70.3,
+   "stop": 157.49,
+   "target": 183.39
   }
  ]
 }
