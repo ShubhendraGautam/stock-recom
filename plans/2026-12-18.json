@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-18",
+ "picks": [
+  {
+   "symbol": "DIVISLAB",
+   "price": 12655.0,
+   "conviction": 74.4,
+   "stop": 12047.34,
+   "target": 13414.57
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "price": 59100.0,
+   "conviction": 73.3,
+   "stop": 56528.94,
+   "target": 62313.83
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "price": 9628.0,
+   "conviction": 72.9,
+   "stop": 9267.28,
+   "target": 10078.91
+  },
+  {
+   "symbol": "PNB",
+   "price": 148.6999969482422,
+   "conviction": 72.0,
+   "stop": 140.09,
+   "target": 159.47
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "price": 5338.0,
+   "conviction": 71.9,
+   "stop": 5020.96,
+   "target": 5734.3
+  },
+  {
+   "symbol": "HAL",
+   "price": 5561.5,
+   "conviction": 71.3,
+   "stop": 5292.97,
+   "target": 5897.16
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8411.0,
+   "conviction": 71.2,
+   "stop": 8054.1,
+   "target": 8857.13
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "price": 1325.4000244140625,
+   "conviction": 70.9,
+   "stop": 1271.76,
+   "target": 1392.45
+  }
+ ]
+}
